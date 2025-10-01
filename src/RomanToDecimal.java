@@ -3,6 +3,12 @@ import java.util.Map;
 import java.util.ArrayList;
 import java.util.Scanner;
 
+/**
+ * RomanToDecimal converts Roman numerals to decimal numbers.
+ * @author 26mensahb
+ * @version 09.30.2025
+ */
+
 public class RomanToDecimal {
     public static int romanToDecimal(String roman) {
         if (roman == null) {
@@ -66,6 +72,11 @@ public class RomanToDecimal {
         return sum;
     }
 
+    /**
+     * Main method that runs the Roman numeral to decimal conversions.
+     * Does command line args, and does the inputed extra.
+     * @param args Roman numeral strings to convert
+     */
     public static void main(String[] args) {
         int decimal = 0;
         for (String s : args) {
@@ -73,6 +84,7 @@ public class RomanToDecimal {
             System.out.println("Input: " + s + "=> output: " + (decimal != -1 ? decimal : "invalid"));
         }
 
+        //Extra
         try (Scanner input = new Scanner(System.in)) {
             System.out.println("Test Out More Roman Numerals:");
             System.out.println("Type STOP to quit");

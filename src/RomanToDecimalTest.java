@@ -33,7 +33,7 @@ public class RomanToDecimalTest {
         assertEquals(-1, RomanToDecimal.romanToDecimal("ABC"));
 
         //Not Equals
-        assertNotEquals(10, RomanToDecimal.romanToDecimal("IX")); // IX = 9 not 10
-        assertNotEquals(50, RomanToDecimal.romanToDecimal("XL")); // XL = 40 not 50
+        assertNotEquals(10, RomanToDecimal.romanToDecimal("IX"));
+        assertNotEquals(50, RomanToDecimal.romanToDecimal("XL"));
     }
 }
